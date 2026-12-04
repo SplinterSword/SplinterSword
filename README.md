@@ -1,18 +1,10 @@
 # 👋 Hi, I'm Sparsh Jain
 
-I got into programming because I loved games and computers as a kid. In my final year of school, my best friend and I built a visual novel game for our CS project — it was so much fun that I started wondering what else I could make. I haven't really stopped since.
+Full-stack engineer building AI products. Lately I've been architecting ElevIQ from a blank repo at Cognitive Sprints and owning three products at Medicoed — a clinical simulation, a RAG pipeline, and Prasha's chat and video platform. I like hard problems, clean systems, and software people actually use.
 
-Now I'm a full-stack engineer building AI products. At Cognitive Sprints I architected ElevIQ from a blank repo and led the team as it grew to three engineers. At Medicoed I own three products — a 35+ screen clinical simulation scored with LLMs, a RAG pipeline over 100+ page medical PDFs, and Prasha's chat and video platform. Still chasing the same feeling of making something people actually use.
-
----
-
-## 🛠 What I work with
-React, Next.js, TypeScript, Node.js, Express, Go, Python (FastAPI), PostgreSQL, MongoDB, pgvector, Docker, GCP/Azure, GitHub Actions, and LLM tooling — RAG, tool-calling agents, Gemini and Groq.
-
----
-
-## 🌐 Find me
-- 🌍 Portfolio: https://job-search-repo-psi.vercel.app/
-- 💼 LinkedIn: https://linkedin.com/in/sparsh-jain2003
-- 🐙 GitHub: https://github.com/SplinterSword
-- ▶️ YouTube: https://youtube.com/@sparshjain3724
+- **Languages:** TypeScript, JavaScript, Python, Go, Lua, Shell Scripting
+- **Projects:** [Octogen](https://github.com/SplinterSword/octogen) (RAG repo Q&A), [Passwuts](https://github.com/SplinterSword/Passwuts) (zero-knowledge vault), [GitMarks](https://github.com/SplinterSword/gitmarks) (Neovim + Go), [EyeNet](https://github.com/SplinterSword/EyeNet) (real-time computer vision)
+- **Open source:** Four merged PRs in [Layer5](https://github.com/layer5io) — theme-aware tooltips, Collapse docs, GSAP scroll fixes, and a production UI fix
+- **Content & talks:** [YouTube demos](https://youtube.com/@sparshjain3724); technical presenter at Vidyut 25 on XGBoost noise-margin prediction
+- **Learning & recognition:** DeepLearning.AI Machine Learning Specialization (Coursera, 2025); Google ADK Hackathon (EduAssistant)
+- **Find me:** [Portfolio](https://job-search-repo-psi.vercel.app/) · [LinkedIn](https://linkedin.com/in/sparsh-jain2003) · [GitHub](https://github.com/SplinterSword) · [YouTube](https://youtube.com/@sparshjain3724)
